@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Путеводитель по Гомельской области</title>
+		<link rel="stylesheet" href="index.css" />
+	</head>
+
+	<body>
+		<input
+			type="radio"
+			name="theme"
+			id="theme-light"
+			class="theme-radio"
+			checked
+		/>
+		<input type="radio" name="theme" id="theme-dark" class="theme-radio" />
+		<input type="radio" name="theme" id="theme-pastel" class="theme-radio" />
+
+		<div class="theme-switcher">
+			<label for="theme-light" title="Светлая">☀️</label>
+			<label for="theme-dark" title="Ночь">🌙</label>
+			<label for="theme-pastel" title="Пастельная">🌸</label>
+		</div>
+
+		<input type="checkbox" id="burger-toggle" class="burger-checkbox" />
+		<label for="burger-toggle" class="burger-btn">
+			<span></span>
+		</label>
+
+		<div class="overlay-panel">
+			<header id="header">
+				<div class="boards">
+					<h1>Путеводитель по Гомельщине</h1>
+				</div>
+				<p class="header-desc">
+					Маршруты, достопримечательности и живая природа юго-востока Беларуси.
+				</p>
+			</header>
+
+			<nav class="nav">
+				<a href="#info" class="nov">О крае</a>
+				<span>|</span>
+				<a href="#places" class="nov">Достопримечательности</a>
+				<span>|</span>
+				<a href="#stay" class="nov">Где остановиться</a>
+				<span>|</span>
+				<a href="#nature" class="nov">Природа</a>
+				<span>|</span>
+				<a href="#foot" class="nov">Контакты</a>
+			</nav>
+
+			<main class="site-container">
+				<section id="info">
+					<hr />
+
+					<div class="boards">
+						<h2>Немного о Гомельщине</h2>
+					</div>
+
+					<div class="cart-wrapper">
+						<div class="cont">
+							<p>
+								Гомельская область — крупнейший регион Беларуси, расположенный
+								на её юго-востоке. Его украшают густые леса Полесья, бескрайние
+								болота и три большие реки — Сож, Припять и Днепр.
+							</p>
+							<p>
+								Центр области — Гомель, второй по численности населения город
+								страны. Он впервые упоминается в летописях 1142 года, а его
+								визитной карточкой уже более двух веков остаётся
+								дворцово-парковый ансамбль Румянцевых и Паскевичей на берегу
+								Сожа.
+							</p>
+							<p>
+								Кроме Гомеля, здесь стоит увидеть древний Туров — вторую по
+								возрасту столицу страны, город мастеров Ветку с уникальным
+								музеем старообрядчества и Лоев с музеем «Битва за Днепр». А на
+								юге области раскинулся национальный парк «Припятский» — дом
+								аистов, журавлей и полесского Зюзи.
+							</p>
+						</div>
+						<div class="image">
+							<img
+								src="https://cdn2.tu-tu.ru/image/pagetree_node_data/1/6ce616c7a1e9ccf1b6639589262ead7b/"
+								alt="Гомель с высоты птичьего полёта"
+							/>
+						</div>
+					</div>
+				</section>
+
+				<hr />
+
+				<div class="video">
+					<div class="boards">
+						<h3>Вот небольшое видео о Гомеле</h3>
+					</div>
+					<p>
+						Ролик поможет почувствовать атмосферу главного города региона и его
+						набережной на реке Сож.
+					</p>
+
+					<iframe
+						src="https://vkvideo.ru/video_ext.php?oid=-228988090&id=456239042&hd=4"
+						allow="
+							autoplay;
+							encrypted-media;
+							fullscreen;
+							picture-in-picture;
+							screen-wake-lock;
+						"
+						allowfullscreen
+					></iframe>
+				</div>
+
+				<hr />
+
+				<section id="places">
+					<div class="kartochka">
+						<div class="kart-section">
+							<div class="kart-section__header">
+								<div class="boards">
+									<h2>Куда съездить?</h2>
+								</div>
+								<p>
+									Три обязательные точки на карте Гомельщины: дворец, древний
+									город и уникальный музей.
+								</p>
+							</div>
+
+							<div class="cart-wrapper">
+								<article class="cart">
+									<h3>Дворец Румянцевых и Паскевичей</h3>
+									<img
+										src="https://commons.wikimedia.org/wiki/Special:FilePath/%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86%20%D0%A0%D1%83%D0%BC%D1%8F%D0%BD%D1%86%D0%B5%D0%B2%D1%8B%D1%85%20%E2%80%94%20%D0%9F%D0%B0%D1%81%D0%BA%D0%B5%D0%B2%D0%B8%D1%87%D0%B5%D0%B9(%D0%93%D0%BE%D0%BC%D0%B5%D0%BB%D1%8C).jpg"
+										alt="Дворец Румянцевых и Паскевичей в Гомеле"
+									/>
+									<p>
+										Жемчужина города и один из самых красивых усадебных
+										ансамблей страны. Внутри — музейные залы, а вокруг — парк с
+										лебединым прудом, зимним садом и башней обозрения.
+									</p>
+									<p><strong>Адрес:</strong> Гомель, пл. Ленина, 2</p>
+									<a id="a" href="https://www.palacegomel.by/">Узнать больше</a>
+								</article>
+
+								<article class="cart">
+									<h2>Туров — древняя столица Полесья</h2>
+									<img
+										src="https://welcome-belarus.ru/wp-content/uploads/2019/10/Туровские-кресты-вырезаны-из-необычного-камня.jpg"
+										alt="Туровские каменные кресты"
+									/>
+									<p>
+										Город, впервые упомянутый в 980 году, — второй по древности
+										в Беларуси. Здесь родился святой Кирилл Туровский, а на
+										Борисоглебском кладбище «растут» из земли знаменитые
+										каменные кресты.
+									</p>
+									<p><strong>Адрес:</strong> Житковичский район, г. Туров</p>
+									<a
+										id="a"
+										href="https://planetabelarus.by/publications/chem-drevniy-turov-mozhet-porazit-sovremennykh-puteshestvennikov/"
+									>
+										Узнать больше
+									</a>
+								</article>
+
+								<article class="cart">
+									<h2>Ветковский музей имени Ф. Г. Шклярова</h2>
+									<img
+										src="https://commons.wikimedia.org/wiki/Special:FilePath/%D0%92%D0%B5%D1%82%D0%BA%D0%B0%D1%9E%D1%81%D0%BA%D1%96%20%D0%BC%D1%83%D0%B7%D0%B5%D0%B9.JPG"
+										alt="Ветковский музей старообрядчества"
+									/>
+									<p>
+										Единственный в стране музей старообрядчества и белорусских
+										традиций: ветковская икона, рукописные книги, рушники и
+										знаменитая резьба по дереву. Филиал музея работает прямо в
+										Гомеле, во дворце.
+									</p>
+									<p><strong>Адрес:</strong> г. Ветка, Красная площадь, 5</p>
+									<a id="a" href="https://vetka.museum.by/">Узнать больше</a>
+								</article>
+							</div>
+						</div>
+
+						<section id="stay">
+							<div class="kart-section">
+								<div class="kart-section__header">
+									<div class="boards">
+										<h2>Где перекусить?</h2>
+									</div>
+									<p>
+										После прогулки по городу — уютные места, где стоит
+										попробовать меню от полесских блюд до авторской пиццы.
+									</p>
+								</div>
+
+								<div class="cart-wrapper">
+									<article class="cart">
+										<h2>Ресторан «Бацьки»</h2>
+										<img
+											src="https://avatars.mds.yandex.net/get-altay/10953738/2a0000018cfdd99e62baa4c69fc7d9dc0850/L_height"
+											alt="Ресторан Бацьки в Гомеле"
+										/>
+										<p>
+											Прекрасное заведение для полноценного обеда после
+											экскурсии по дворцу: национальная кухня и сезонные новинки
+											меню.
+										</p>
+										<p><strong>Адрес:</strong> Гомель, Советская улица, 14</p>
+										<a id="a" href="https://batski.by/">Узнать больше</a>
+									</article>
+
+									<article class="cart">
+										<h2>Кафе «7 Пятниц»</h2>
+										<img
+											src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/05/3a/73/bc/getlstd-property-photo.jpg?w=900&h=500&s=1"
+											alt="Кафе 7 Пятниц в Гомеле"
+										/>
+										<p>
+											Кафе с необычным «космическим» интерьером и изысканным
+											меню — идеальный выбор для неспешного ужина на набережной
+											Сожа.
+										</p>
+										<p><strong>Адрес:</strong> Гомель, проспект Ленина, 6</p>
+										<a
+											id="a"
+											href="https://www.tripadvisor.ru/Restaurant_Review-g297309-d6384717-Reviews-Seven_Fridays-Gomel_Gomel_Region.html"
+										>
+											Узнать больше
+										</a>
+									</article>
+
+									<article class="cart">
+										<h2>Кафе D.O.M</h2>
+										<img
+											src="https://www.holiday.by/files/houses/thumbnails/houses_gallery_large_preview/8671/b07f984e880f660a7b450ab02742807105de755e.jpeg"
+											alt="Кафе D.O.M в Гомеле"
+										/>
+										<p>
+											Отличный выбор при остром желании вкусной пиццы после дня,
+											проведённого в парке Румянцевых и Паскевичей.
+										</p>
+										<p><strong>Адрес:</strong> Гомель, проспект Ленина, 34</p>
+										<a
+											id="a"
+											href="https://just-eat.by/shopinfo/kofeinya-dom-gomel.html"
+										>
+											Узнать больше
+										</a>
+									</article>
+								</div>
+							</div>
+						</section>
+
+						<section id="nature">
+							<div class="kart-section">
+								<div class="kart-section__header">
+									<div class="boards">
+										<h2>Природа и маршруты</h2>
+									</div>
+									<p>
+										Полесье — это сотни километров троп, лугов и рек. Вот с чего
+										начать.
+									</p>
+								</div>
+
+								<div class="cart-wrapper">
+									<article class="cart">
+										<h3>Нацпарк «Припятский»</h3>
+										<img
+											src="https://commons.wikimedia.org/wiki/Special:FilePath/%D0%92%D0%B5%D1%80%D1%85%D0%BE%D0%B2%D0%BE%D0%B5%20%D0%B1%D0%BE%D0%BB%D0%BE%D1%82%D0%BE%2C%20%D0%9D%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%B0%D1%80%D0%BA%20%22%D0%9F%D1%80%D0%B8%D0%BF%D1%8F%D1%82%D1%81%D0%BA%D0%B8%D0%B9%22.jpg"
+											alt="Верховое болото национального парка Припятский"
+										/>
+										<p>
+											Около 200 тысяч гектаров дикой поймы Припяти: экотропы,
+											сафари-парк с зубрами и поместье Полесского Зюзи. Весной
+											сюда съезжаются бердвотчеры со всей Европы.
+										</p>
+										<p>
+											<strong>Адрес:</strong> Петриковский район, аг. Ляскович
+										</p>
+										<a id="a" href="https://www.npp.by/">Узнать больше</a>
+									</article>
+
+									<article class="cart">
+										<h2>Туровский луг</h2>
+										<img
+											src="https://commons.wikimedia.org/wiki/Special:FilePath/%D0%97%D0%B0%D0%BB%D0%B8%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%BB%D1%83%D0%B3%2C%20%D0%9D%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%B0%D1%80%D0%BA%20%22%D0%9F%D1%80%D0%B8%D0%BF%D1%8F%D1%82%D1%81%D0%BA%D0%B8%D0%B9%22.jpg"
+											alt="Заливной луг в пойме Припяти"
+										/>
+										<p>
+											Заливной луг возле Турова, где гнездятся редкие птицы из
+											Красной книги: белая лазоревка, большой подорлик,
+											поручейник. Здесь же стоит единственный в мире памятник
+											мородунке.
+										</p>
+										<p>
+											<strong>Адрес:</strong> у г. Туров, Житковичский район
+										</p>
+										<a
+											id="a"
+											href="https://planetabelarus.by/publications/chem-drevniy-turov-mozhet-porazit-sovremennykh-puteshestvennikov/"
+										>
+											Узнать больше
+										</a>
+									</article>
+
+									<article class="cart">
+										<h2>Прогулки на теплоходе по Сожу</h2>
+										<img
+											src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQghqRddPh04dzhdHjmxFQfFn8GDLNSwKZ0qE6rfUaBEdf5QoKAL27EPuoE&s=10"
+											alt="Прогулка на теплоходе по реке Сож"
+										/>
+										<p>
+											С воды видны дворцово-парковый ансамбль, набережная и
+											зелёные берега Сожа — Гомель, который не увидеть с
+											набережной.
+										</p>
+										<p><strong>Адрес:</strong> Гомель, Киевский спуск</p>
+										<a id="a" href="https://www.instagram.com/p/DZPsJgaK582/">
+											Узнать больше
+										</a>
+									</article>
+								</div>
+							</div>
+						</section>
+					</div>
+				</section>
+
+				<section id="foot">
+					<footer>
+						<div class="contact-container">
+							<h1>Контакты</h1>
+							<h1 class="subtitle">Знаешь классное место? Расскажи нам!</h1>
+
+							<form class="contact-form">
+								<div class="form-group">
+									<label for="name">Твоё имя</label>
+									<input type="text" id="name" placeholder="Введи своё имя" />
+								</div>
+
+								<div class="form-group">
+									<label for="email">Электронная почта</label>
+									<input
+										type="email"
+										id="email"
+										placeholder="example@mail.ru"
+									/>
+								</div>
+
+								<div class="form-group">
+									<label for="message">Сообщение</label>
+									<textarea
+										id="message"
+										rows="5"
+										placeholder="Напиши что-нибудь..."
+									></textarea>
+								</div>
+
+								<button type="submit" class="submit-btn">Отправить</button>
+							</form>
+						</div>
+					</footer>
+				</section>
+			</main>
+		</div>
+	</body>
+</html>
